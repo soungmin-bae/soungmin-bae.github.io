@@ -1,0 +1,146 @@
+[
+  {
+    "date": "2027/03/02",
+    "title": "Active-Learning-Accelerated Path-Integral Molecular Dynamics for Predicting Quantum Nuclear Effects on Material Properties",
+    "venue": "Invited presentation, Symposium 8: Materials Design and Data-Driven Discovery, AMF-AMEC 2027, Jeju, Republic of Korea. (Exact presentation date to be confirmed.)",
+    "url": "https://www.amf-amec-2027.org/",
+    "upcoming": true,
+    "display_date": "March 2027 · date to be confirmed",
+    "year": "2027"
+  },
+  {
+    "date": "2026/12/12",
+    "title": "Nuclear Quantum Effects on Collective Lattice Dynamics and Negative Thermal Expansion",
+    "venue": "Invited talk, 12th Japan–Thailand Theoretical and Computational Chemistry Workshop (JTTCC12), Yokohama City University, Yokohama, Japan.",
+    "url": "https://ycuqpc.github.io/JTTCC12th/",
+    "upcoming": false,
+    "display_date": "2026/12",
+    "year": "2026"
+  },
+  {
+    "date": "2026/11/17",
+    "title": "Isotope-Controlled Negative Thermal Expansion through Quantum-Renormalized Lattice Dynamics",
+    "venue": "Invited presentation, 2026 Asia-Pacific International Conference on Materials and Environmental Engineering (APME 2026), hosted by Pusan National University, Busan, Republic of Korea.",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2026/11",
+    "year": "2026"
+  },
+  {
+    "date": "2026/08/10",
+    "title": "Koopmans-Compliant Density-Functional Approaches to Small-Polaron Formation in Functional Materials",
+    "venue": "Invited talk, T04: Semiconductor Physics and Nanoscience, CCP 2026, Republic of Korea (17:00–17:30).",
+    "url": "https://ccp2026.kr/index.php?GP=program/invited",
+    "upcoming": false,
+    "display_date": "2026/08",
+    "year": "2026"
+  },
+  {
+    "date": "2026/06/02",
+    "title": "Koopmans-compliant DFT approaches to polaron formation in functional materials",
+    "venue": "Invited talk, Special MRS-K–MRS-J Joint Symposium (SS03), Global Conference of Innovation Materials (GCIM 2026), ICC Jeju, Republic of Korea (16:50–17:10; IN-SS03-0218).",
+    "url": "https://gcim2026.org/2026/index.php?GP=pro/special",
+    "upcoming": false,
+    "display_date": "2026/06",
+    "year": "2026"
+  },
+  {
+    "date": "2026/3/5",
+    "title": "Small Polaron formation in various insulating materals",
+    "venue": "Place: Ishii Group, Kanazawa University, Kanazawa, Japan",
+    "url": "http://cphys.s.kanazawa-u.ac.jp/~lab-ishii/",
+    "upcoming": false,
+    "display_date": "2026/3",
+    "year": "2026"
+  },
+  {
+    "date": "2025/12/08",
+    "title": "Universal small polaron formations in chemically-doped MoS2",
+    "venue": "Place: Bexco, Busan, South Korea",
+    "url": "https://www.icamd.or.kr/",
+    "upcoming": false,
+    "display_date": "2025/12",
+    "year": "2025"
+  },
+  {
+    "date": "2025/6/1",
+    "title": "Universal polaronic formations in chemical-doped of MoS2",
+    "venue": "Place: Kanagawa L-Plaza, Yokohama, Japan",
+    "url": "https://accms.mobility.niche.tohoku.ac.jp/ACCMS-11/",
+    "upcoming": false,
+    "display_date": "2025/6",
+    "year": "2025"
+  },
+  {
+    "date": "2024/12/20",
+    "title": "Universal polaronic description in chemical doping of MoS2 from first principles",
+    "venue": "Place: The 147th institute for materials research lecture (KINKEN kouenkai)",
+    "url": "http://www.imr.tohoku.ac.jp/kouenkai/reports/147.html",
+    "upcoming": false,
+    "display_date": "2024/12",
+    "year": "2024"
+  },
+  {
+    "date": "2024/05/01",
+    "title": "Polaronic behavior and impurity conduction of chemically doped 2D-MoS2",
+    "venue": "Place: EE Colloquium, Department of Electrical Engineering, Korea Advanced Institute of Science & Technology (KAIST)",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2024/05",
+    "year": "2024"
+  },
+  {
+    "date": "2024/03/21",
+    "title": "Carrier self-trapping and some related phenomena in solids studied from first principles",
+    "venue": "Place: Kumagai group, Institute for Material Research, Tohoku University",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2024/03",
+    "year": "2024"
+  },
+  {
+    "date": "2024/01/04",
+    "title": "Point defect related phenomena: nonradiative carrier capture & broad photoluminescence",
+    "venue": "Place: Ki-Ju Yee group, Chungnam National University",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2024/01",
+    "year": "2024"
+  },
+  {
+    "date": "2023/01/17",
+    "title": "Higher-order optical response of acoustic phonon generation in monolayer MoSe2 observed by sub-10-fs coherent phonon spectroscopy",
+    "venue": "Place: Department of Physics, Chungnam National University",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2023/01",
+    "year": "2023"
+  },
+  {
+    "date": "2022/07/28",
+    "title": "Carrier-driven ultrafast coherent phonon generation in monolayer MoSe2",
+    "venue": "Place: Center for Theoretical Physics of Complex Systems, Institute for Basic Science",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2022/07",
+    "year": "2022"
+  },
+  {
+    "date": "2020/12/09",
+    "title": "Prediction of the Physical Properties of MXenes Using First-Principles Calculations",
+    "venue": "Place: 30th Annual Meeting of the Japanese MRS, Area E",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2020/12",
+    "year": "2020"
+  },
+  {
+    "date": "2019/06/21",
+    "title": "Spectroscopy analysis of vibrational and electronic properties from ab inito approach",
+    "venue": "Place: Department of Physics, Ewha Womans University",
+    "url": "",
+    "upcoming": false,
+    "display_date": "2019/06",
+    "year": "2019"
+  }
+]

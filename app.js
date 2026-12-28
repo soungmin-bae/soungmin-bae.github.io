@@ -1,0 +1,2 @@
+const select=document.querySelector('#publication-year');const archive=document.querySelector('#publication-archive');
+if(select) select.addEventListener('change',()=>{const year=select.value;let count=0;document.querySelectorAll('.paper').forEach(p=>{p.hidden=year!=='all'&&p.dataset.year!==year;if(!p.hidden)count++});archive.hidden=year!=='all'&&Number(year)>=2024;if(year!=='all'&&Number(year)<2024)archive.open=true;document.querySelector('#publication-status').textContent=`${count} publications match the selected year`;});

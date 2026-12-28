@@ -1,0 +1,23 @@
+[
+  {
+    "name": "macer",
+    "type": "Python package",
+    "description": "A command-line environment for materials simulations with machine-learned force fields, covering structure relaxation, molecular dynamics, phonons and point defects.",
+    "url": "https://pypi.org/project/macer/",
+    "label": "View on PyPI"
+  },
+  {
+    "name": "macer-web",
+    "type": "Browser application",
+    "description": "A browser workspace for crystal structures, relaxation, phonons, Raman / IR analysis and defect calculations.",
+    "url": "https://soungmin-bae.github.io/macer-web-preview/web/design/",
+    "label": "Open macer-web"
+  },
+  {
+    "name": "symfc-vasp",
+    "type": "Python package",
+    "description": "Fit second- and third-order force constants from finite-temperature VASP trajectories with symfc, and calculate phonon dispersions and mode-Gr\u00fcneisen parameters.",
+    "url": "https://github.com/soungmin-bae/symfc-vasp",
+    "label": "View on GitHub"
+  }
+]
