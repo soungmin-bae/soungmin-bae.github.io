@@ -78,7 +78,7 @@ for key,label,filename in routes:
  else:
   content+=sections['contact'].replace('class="contact-section"','class="contact-section home-contact"')
  output=header+'<main id="main">'+content+foot
- output=output.replace('?v=4','?v=14')
+ output=output.replace('?v=4','?v=15')
  if key=='home':output=output.replace('<body>','<body class="home-page">')
  (R/filename).write_text(output)
  if key=='home':(R/'ssmt-study.html').write_text(output)

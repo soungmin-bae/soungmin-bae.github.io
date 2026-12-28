@@ -4,7 +4,7 @@
 - Home and Contact share the lighter navy background #1c303e.
 - Times New Roman headings; readable sans-serif body text. Preserve the visible desktop/mobile navigation and separate page URLs. No smooth-scrolling menu, decorative arrows or invented research slogans.
 - Header: Soungmin Bae without a dot, followed by the inline Assistant Professor · Gifu University appointment.
-- Home portrait: 245px desktop, 210px tablet, 102–150px mobile, original 902:1160 aspect ratio. Desktop introduction beside the image; mobile introduction below name/photo.
+- Home portrait: 175px desktop, 160px tablet, 96–130px mobile, original 902:1160 aspect ratio. Photo aligns with name/appointment, inset from the right edge on desktop to match the owner’s marked box. Introduction spans below the identity/photo row.
 - University and Personal email labels: 15px. Academic tagline: 18px desktop, 17px mobile.
 - Home ends with the restrained navy contact band; do not reintroduce the large repeated menu directory.
 - Each publication underlines Soungmin Bae and marks that author's corresponding role only when explicitly supported by the supplied CV. Keep the explanatory legend.
