@@ -115,3 +115,11 @@ h1,h2,.wordmark{font-family:"Times New Roman",Times,"Hiragino Mincho ProN","Yu M
  .hero h1{font-size:34px}
  .portrait-panel img{width:96px;height:auto}
 }
+
+/* Balance the heading with the compact portrait rather than enlarging the image. */
+@media(min-width:1001px){
+ .hero h1{font-size:64px}
+ .hero-identity{padding-right:235px;column-gap:48px;align-items:center}
+ .portrait-panel{align-self:center}
+ .hero-identity .hero-intro{max-width:850px}
+}

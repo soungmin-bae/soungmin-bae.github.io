@@ -8,3 +8,5 @@
 - University and Personal email labels: 15px. Academic tagline: 18px desktop, 17px mobile.
 - Home ends with the restrained navy contact band; do not reintroduce the large repeated menu directory.
 - Each publication underlines Soungmin Bae and marks that author's corresponding role only when explicitly supported by the supplied CV. Keep the explanatory legend.
+
+Home balance: desktop name 64px paired with the compact 175px portrait; image moves closer to the name/appointment block and is vertically centered.
